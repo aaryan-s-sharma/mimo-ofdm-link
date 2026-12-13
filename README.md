@@ -113,4 +113,8 @@ tests/            checks against known results: the DFT diagonalises C, a noisel
                   LS error = 1/SNR, OMP recovers a sparse channel exactly, water-filling optimality
 ```
 
+## References
+
+- A. K. Jagannatham, *Applied Linear Algebra for Signal Processing, Data Analytics and Machine Learning*, NPTEL, IIT Kanpur.
+
 MIT License
