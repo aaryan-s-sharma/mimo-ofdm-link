@@ -1,5 +1,4 @@
-"""Stage 5 - If the transmitter knew the channel: SVD precoding + water-filling over space and frequency.
-Course: Week 4 (SVD, MIMO beamforming, rate maximisation)."""
+"""Stage 5 - If the transmitter knew the channel: SVD precoding + water-filling over space and frequency."""
 import _path  # noqa: F401
 import matplotlib.pyplot as plt
 import numpy as np
