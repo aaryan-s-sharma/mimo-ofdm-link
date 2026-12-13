@@ -1,5 +1,4 @@
-"""Stage 1 - OFDM: the cyclic prefix makes the channel circulant, the DFT diagonalises it.
-Course: Week 2 (matrices), Week 3 (eigendecomposition), Week 8 (FFT/IFFT matrices, OFDM)."""
+"""Stage 1 - OFDM: the cyclic prefix makes the channel circulant, and the DFT diagonalises it."""
 import _path  # noqa: F401
 import matplotlib.pyplot as plt
 import numpy as np
