@@ -1,5 +1,4 @@
-"""Stage 3 - Channel estimation from pilots: LS -> delay-domain LS -> LMMSE -> OMP.
-Course: Week 5 (least squares), Week 6 (LMMSE estimation), Week 11 (compressive sensing, OMP)."""
+"""Stage 3 - Channel estimation from pilots: LS, delay-domain LS, LMMSE and OMP."""
 import _path  # noqa: F401
 from dataclasses import replace
 
