@@ -1,5 +1,4 @@
-"""Stage 2 - What the receiver sees: frequency-selective MIMO channel, then ZF / MMSE equalisation.
-Course: Week 5 (least squares / pseudo-inverse), Week 6 (LMMSE)."""
+"""Stage 2 - What the receiver sees: a frequency-selective MIMO channel, then ZF / MMSE equalisation."""
 import _path  # noqa: F401
 import matplotlib.pyplot as plt
 import numpy as np
