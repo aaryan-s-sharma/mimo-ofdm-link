@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mimo-ofdm-link"
+version = "0.1.0"
+description = "A 2x2 MIMO-OFDM link built from applied linear algebra: OFDM, LS/LMMSE/OMP channel estimation, ZF/MMSE detection, SVD water-filling"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["mimo_ofdm"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
