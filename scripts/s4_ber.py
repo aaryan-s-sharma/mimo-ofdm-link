@@ -1,5 +1,4 @@
-"""Stage 4 - End-to-end bit error rate: which detector, and how much does channel estimation cost?
-Course: Weeks 5, 6, 8 together."""
+"""Stage 4 - End-to-end bit error rate: which detector, and how much does channel estimation cost?"""
 import _path  # noqa: F401
 from dataclasses import replace
 
